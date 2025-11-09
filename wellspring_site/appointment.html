@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WellSpring Family Clinic - community health services, appointments, BMI calculator.">
+  <title>Appointment Request | WellSpring Family Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="WellSpring Family Clinic home">WellSpring<span>Clinic</span></a>
+  <nav aria-label="Primary">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
+    <ul id="primary-nav" class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="bmi.html">BMI Calculator</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+
+<section class="page-header reveal">
+  <h1>Appointment Request</h1>
+  <p>Send us your preferred date and contact details. We’ll confirm by phone or email.</p>
+</section>
+
+<section class="panel reveal">
+  <form id="appt-form">
+    <div class="form-row">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" required>
+    </div>
+    <div class="form-row">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+    </div>
+    <div class="form-row">
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel" required>
+    </div>
+    <div class="form-row">
+      <label for="date">Preferred Date</label>
+      <input id="date" name="date" type="date" required>
+    </div>
+    <div class="form-row">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" placeholder="Reason for visit…"></textarea>
+    </div>
+
+    <div class="form-row">
+      <button type="submit" class="btn">Send Request</button>
+      <button type="reset" class="btn btn-secondary" aria-label="Clear form">Clear</button>
+    </div>
+
+    <p class="help">Tip: To enable direct email delivery without a backend, add EmailJS public key & service/template IDs in <code>assets/js/main.js</code>. A mailto fallback is provided.</p>
+  </form>
+</section>
+
+</main>
+<footer class="site-footer">
+  <p>&copy; 2025 WellSpring Family Clinic • 123 Community Road, Melbourne VIC • Mon–Fri 8:00–18:00</p>
+</footer>
+</body>
+</html>

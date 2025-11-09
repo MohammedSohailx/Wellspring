@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WellSpring Family Clinic - community health services, appointments, BMI calculator.">
+  <title>Contact | WellSpring Family Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="WellSpring Family Clinic home">WellSpring<span>Clinic</span></a>
+  <nav aria-label="Primary">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ Menu</button>
+    <ul id="primary-nav" class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="bmi.html">BMI Calculator</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+
+<section class="page-header reveal">
+  <h1>Contact Us</h1>
+  <p>We’d love to hear from you. Find us or send a message below.</p>
+</section>
+<section class="grid-2 reveal">
+  <div>
+    <h2>Details</h2>
+    <p><strong>Address:</strong> 123 Community Road, Melbourne VIC<br>
+       <strong>Phone:</strong> (03) 1234 5678<br>
+       <strong>Email:</strong> hello@wellspringclinic.example</p>
+    <h2>Map</h2>
+    <p><img class="map-img" loading="lazy" src="https://images.unsplash.com/photo-1502920917128-1aa500764b43?auto=format&fit=crop&w=1200&q=80" alt="Map preview of clinic location"></p>
+    <p><a href="https://maps.google.com" target="_blank" rel="noopener">Open in Google Maps</a></p>
+  </div>
+  <div>
+    <h2>Quick Message</h2>
+    <form id="contact-form">
+      <div class="form-row">
+        <label for="cname">Name</label>
+        <input id="cname" required>
+      </div>
+      <div class="form-row">
+        <label for="cemail">Email</label>
+        <input id="cemail" type="email" required>
+      </div>
+      <div class="form-row">
+        <label for="cmsg">Message</label>
+        <textarea id="cmsg" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <p>&copy; 2025 WellSpring Family Clinic • 123 Community Road, Melbourne VIC • Mon–Fri 8:00–18:00</p>
+</footer>
+</body>
+</html>

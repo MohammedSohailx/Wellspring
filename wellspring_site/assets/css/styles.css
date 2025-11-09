@@ -1,0 +1,62 @@
+
+:root { --bg:#ffffff; --text:#0b1421; --muted:#566079; --brand:#1b6ef3; --brand-2:#6ea8fe; --card:#f6f8fc; }
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; color:var(--text); background:var(--bg); }
+.site-header { display:flex; align-items:center; justify-content:space-between; padding:1rem 1.25rem; position:sticky; top:0; background:rgba(255,255,255,0.9); backdrop-filter: saturate(180%) blur(8px); border-bottom:1px solid #e6e9f2; z-index:1000; }
+.logo { font-weight:800; text-decoration:none; color:var(--text); font-size:1.25rem; }
+.logo span { color:var(--brand); }
+.nav-list { display:flex; gap:1rem; list-style:none; margin:0; padding:0; }
+.nav-list a { text-decoration:none; color:var(--text); font-weight:600; padding:.5rem .75rem; border-radius:.5rem; }
+.nav-list a:hover, .nav-list a:focus { background:var(--card); outline:none; }
+.nav-toggle { display:none; }
+
+main { padding:1.25rem; max-width:1100px; margin: 0 auto; }
+.hero { display:grid; grid-template-columns: 1.2fr .8fr; gap:1.25rem; padding:1rem; align-items:center; background:linear-gradient(180deg, #eef3ff 0%, #fff 100%); border:1px solid #e6e9f2; border-radius:1rem; }
+.hero h1 { font-size:2.2rem; margin:.2rem 0 .6rem; }
+.hero .btn { margin-top:.75rem; }
+.hero-hours { background:var(--card); border:1px solid #e6e9f2; padding:1rem; border-radius:.75rem; }
+.features { display:grid; grid-template-columns: repeat(3,1fr); gap:1rem; margin-top:1.25rem; }
+.card { background:var(--card); border:1px solid #e6e9f2; padding:1rem; border-radius:.75rem; }
+.cta { text-align:center; margin:1.5rem 0; padding:1.5rem; background:linear-gradient(180deg, #fff 0%, #eef3ff 100%); border:1px solid #e6e9f2; border-radius:1rem; }
+
+.page-header { margin: .5rem 0 1rem; padding-bottom:.5rem; border-bottom:1px dashed #dfe3ee; }
+.grid-2 { display:grid; grid-template-columns: repeat(2,1fr); gap:1rem; }
+.panel { background:var(--card); border:1px solid #e6e9f2; padding:1rem; border-radius:.75rem; }
+
+.form-row { display:flex; flex-direction:column; gap:.4rem; margin-bottom:.7rem; }
+.input-group { display:flex; gap:.5rem; }
+input, select, textarea { padding:.6rem .7rem; border:1px solid #cfd6e6; border-radius:.55rem; font: inherit; }
+input:focus, select:focus, textarea:focus { outline:2px solid var(--brand-2); border-color: var(--brand-2); }
+.btn { display:inline-block; border:none; background:var(--brand); color:#fff; padding:.6rem 1rem; border-radius:.6rem; font-weight:700; cursor:pointer; text-decoration:none; }
+.btn:hover { filter: brightness(0.95); }
+.btn-secondary { background:#0b1421; }
+
+.result { margin-top:1rem; padding:1rem; background:#fff; border:1px solid #e6e9f2; border-radius:.6rem; }
+
+.site-footer { margin-top:2rem; padding:1rem; text-align:center; color:var(--muted); border-top:1px solid #e6e9f2; }
+
+/* Reveal on scroll */
+.reveal { opacity:0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity:1; transform: none; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+  .nav-toggle { display:block; background:transparent; border:1px solid #e6e9f2; padding:.4rem .6rem; border-radius:.5rem; }
+  .nav-list { display:none; flex-direction:column; background:#fff; position:absolute; right:1rem; top:3.5rem; border:1px solid #e6e9f2; border-radius:.5rem; padding:.5rem; }
+  .nav-list.open { display:flex; }
+}
+
+
+/* Images */
+.img-resp { max-width: 100%; height: auto; display: block; border-radius: .75rem; border:1px solid #e6e9f2; }
+.hero-grid { display:grid; grid-template-columns: 1.1fr .9fr; gap:1.25rem; align-items:center; }
+.hero-img { width:100%; height:auto; border-radius:1rem; border:1px solid #e6e9f2; }
+.avatar { width:120px; height:120px; border-radius:50%; object-fit:cover; border:2px solid #e6e9f2; }
+.service-thumb { width:100%; height:160px; object-fit:cover; border-radius:.6rem; border:1px solid #e6e9f2; margin-bottom:.5rem; }
+.map-img { width:100%; height:auto; border-radius:.75rem; border:1px solid #e6e9f2; }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+}
